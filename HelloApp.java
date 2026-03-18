@@ -1,10 +1,10 @@
 public class HelloApp{
  public static void main(String[] args){
     StringBuilder s = new StringBuilder("Hello ");
-    if(args.length >0){int i;
-    for(i=0;args.length>i;i++){
-        s.append(args[i]);
-        if (i<args.length-1){
+    if( args.length>0){
+    for(String n:args){
+        s.append(n);
+        if (n!=args[args.length-1]){
             s.append(",");
         }
     }
